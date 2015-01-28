@@ -12,15 +12,11 @@
 
 ## Version 1.4.0
 
-- Find and replace substrings within selected tasks
+- Add status bar that shows number of tasks, which filter applies, etc.
 
 ## Version 1.5.0
 
-- Add status bar that shows number of tasks, which filter applies, etc.
-
-## Version 1.5.1
-
-- Add customizations to task bar
+- Find and replace substrings within selected tasks
 
 # Version 2 Release Train
 
