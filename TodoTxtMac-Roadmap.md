@@ -1,6 +1,6 @@
-# Version 1 Release Train
+# Version 1 Releases
 
-## Version 1.3.0
+## Version 1.3.0 (January 2015)
 
 - Threshold date support ("t:yyyy-mm-dd")
 - Prepend text to existing tasks (Option+T)
@@ -10,22 +10,19 @@
 - Reset filters to defaults button in Filter window (use this if you experience problems loading/displaying files after upgrading)
 - Various minor enhancements
 
-## Version 1.4.0
+## Version 1.4.0 (February 2015)
 
 - Add status bar that shows number of tasks, which filter applies, etc.
-
-## Version 1.5.0
-
 - Find and replace substrings within selected tasks
 
-# Version 2 Release Train
+# Version 2 Releases
 
-## Version 2.0.0
+## Version 2.0.0 (TBD)
 
 - Add collapsible side bar for setting filters, similar to Todotxt Touch iPad app
 
-# Version 3 Release Train
+# Version 3 Releases
 
-## Version 3.0.0
+## Version 3.0.0 (Someday)
 
 - Port from Objective-C to Swift.
