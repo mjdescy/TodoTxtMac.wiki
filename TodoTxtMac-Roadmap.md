@@ -13,6 +13,7 @@
 ## Version 1.4.0 (February 2015)
 
 - Add status bar that shows number of tasks, which filter applies, etc.
+- Add list of projects and contexts to Task List Metadata window.
 - Find and replace substrings within selected tasks
 
 # Version 2 Releases
