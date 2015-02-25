@@ -13,8 +13,14 @@
 ## Version 1.4.0 (February 2015)
 
 - Add status bar that shows number of tasks, which filter applies, etc.
-- Add list of projects and contexts to Task List Metadata window.
+- Add list of projects and contexts to Task List Metadata window
 - Find and replace substrings within selected tasks
+
+## Version 1.5.0 (TBD)
+
+- Improve filter preset and search bar interrelationship
+- Fix known filter-related bugs
+- Improve text parsing of tasks
 
 # Version 2 Releases
 
@@ -26,4 +32,4 @@
 
 ## Version 3.0.0 (Someday)
 
-- Port from Objective-C to Swift.
+- Port from Objective-C to Swift
