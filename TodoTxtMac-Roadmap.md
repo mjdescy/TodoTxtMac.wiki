@@ -16,11 +16,15 @@
 - Add list of projects and contexts to Task List Metadata window
 - Find and replace substrings within selected tasks
 
-## Version 1.5.0 (TBD)
+## Version 1.5.0 (March 2015)
 
 - Improve filter preset and search bar interrelationship
 - Fix known filter-related bugs
 - Improve text parsing of tasks
+
+## Version 1.6.0 (TBD)
+
+- Change from cell-based NSTableView to view-based NSTableView for forward OS X compatibility.
 
 # Version 2 Releases
 
