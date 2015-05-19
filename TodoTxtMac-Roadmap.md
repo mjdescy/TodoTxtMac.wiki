@@ -22,6 +22,12 @@
 - Fix known filter-related bugs
 - Improve text parsing of tasks
 
+## Version 1.5.1 (May 2015)
+
+- Improve text parsing of tasks to more strictly treat whitespace
+- Fix timezone-related bugs affecting the date picker for the "set due date" command
+- Fix bug that prevented the task priority font from matching the the user-selected font
+
 ## Version 1.6.0 (TBD)
 
 - Change from cell-based NSTableView to view-based NSTableView for forward OS X compatibility.
