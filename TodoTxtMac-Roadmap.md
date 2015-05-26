@@ -28,7 +28,11 @@
 - Fix timezone-related bugs affecting the date picker for the "set due date" and "set threshold date" commands
 - Fix bug that prevented the task priority font from matching the the user-selected font
 
-## Version 1.6.0 (TBD)
+## Version 1.6.0 (June 2015)
+
+- Full undo/redo support
+
+## Version 1.7.0 (TBD)
 
 - Change from cell-based NSTableView to view-based NSTableView for forward OS X compatibility.
 
