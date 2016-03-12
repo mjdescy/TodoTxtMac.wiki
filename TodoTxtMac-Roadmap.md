@@ -1,3 +1,20 @@
+# Version 2 Releases
+
+## Version 2.0.0
+
+- Remove deprecated methods as of Mac OS X 10.11 (except for the cell-based table view).
+- Minor UI refresh related to the new task text field placement.
+
+## Future 2.0 releases
+
+- Add recurring tasks feature.
+- Change filter state and due state definitions to match what is implemented in SwiftoDo.
+- Add ability to reload file when it is changed by another app, such as Dropbox.
+- Change from cell-based NSTableView to view-based NSTableView for forward OS X compatibility.
+- Fix any bugs.
+- Maintain compatibility with the next major Mac OS X release.
+
+
 # Version 1 Releases
 
 ## Version 1.3.0 (January 2015)
@@ -31,19 +48,3 @@
 ## Version 1.6.0 (June 2015)
 
 - Full undo/redo support
-
-## Version 1.7.0 (TBD)
-
-- Change from cell-based NSTableView to view-based NSTableView for forward OS X compatibility.
-
-# Version 2 Releases
-
-## Version 2.0.0 (TBD)
-
-- Add collapsible side bar for setting filters, similar to Todotxt Touch iPad app
-
-# Version 3 Releases
-
-## Version 3.0.0 (Someday)
-
-- Port from Objective-C to Swift
